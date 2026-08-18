@@ -3,4 +3,4 @@
 A lightweight command-line tool to manage personal tasks.
 
 ## Status
-Interface type: Standard Shell Script
+Interface type: Interactive Terminal & Standard Shell Script
